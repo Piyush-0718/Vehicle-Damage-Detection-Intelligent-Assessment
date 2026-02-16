@@ -1,0 +1,16 @@
+[
+  {
+    "image_id": "sample_001",
+    "file_name": "data/images/sample_001.jpg",
+    "width": 1280,
+    "height": 720,
+    "annotations": [
+      {
+        "bbox": [240, 260, 560, 410],
+        "damage_type": "scratch",
+        "severity": "low",
+        "impact": "cosmetic"
+      }
+    ]
+  }
+]

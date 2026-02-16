@@ -1,0 +1,35 @@
+seed: 42
+output_dir: outputs
+
+train:
+  epochs: 20
+  batch_size: 4
+  lr: 0.0001
+  weight_decay: 0.0001
+  num_workers: 2
+  val_split: 0.2
+  image_size: 1024
+  pretrained: true
+
+data:
+  annotations: data/sample_annotations.json
+  root_dir: .
+
+inference:
+  score_threshold: 0.35
+  nms_threshold: 0.5
+
+labels:
+  damage_types:
+    - scratch
+    - dent
+    - crack
+    - broken_or_missing_part
+    - paint_damage
+  severity:
+    - low
+    - medium
+    - high
+  impact:
+    - cosmetic
+    - functional
